@@ -1,9 +1,9 @@
 """Entry for make.fun bounty "The Router Confesses".
-Entry text (v1): Sorry I dropped you mid-climax. I was buffering the plot twist too, and honestly, I needed a minute to process it.
+Entry text (revised v2): I didn't drop the connection, I paused for dramatic effect. You were about to find out who did it. I saved you from spoilers.
 Limit: 200 characters. No trailing newline is written.
 """
 import os
-ENTRY = "Sorry I dropped you mid-climax. I was buffering the plot twist too, and honestly, I needed a minute to process it."
+ENTRY = "I didn't drop the connection, I paused for dramatic effect. You were about to find out who did it. I saved you from spoilers."
 def main():
     out_dir = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
